@@ -1,0 +1,4 @@
+.env
+__pycache__/
+*.pyc
+eink_display_data.json
