@@ -42,6 +42,8 @@ def get_route_traffic(origin, destination):
             }
         else:
             print(f"Maps API returned status: {data.get('status')}")
+            if "error_message" in data:
+                print(f"Error message: {data['error_message']}")
             return None
             
     except requests.exceptions.RequestException as e:
